@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio Broo</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body
+    class="bg-gray-100 text-gray-800 dark:bg-gray-900 dark:text-gray-100 transition"
+  >
+    <!-- Navbar -->
+    <nav class="bg-blue-600 p-4 text-white flex justify-between items-center">
+      <h1 class="text-xl font-bold">Portfolio Broo</h1>
+      <div class="space-x-4">
+        <a href="#about" class="hover:underline">About</a>
+        <a href="#projects" class="hover:underline">Projects</a>
+        <a href="#contact" class="hover:underline">Contact</a>
+      </div>
+      <button
+        onclick="document.body.classList.toggle('dark')"
+        class="bg-white text-blue-600 px-3 py-1 rounded hover:bg-gray-200"
+      >
+        🌙 Dark Mode
+      </button>
+    </nav>
+
+    <!-- About Section -->
+    <section id="about" class="p-10 text-center">
+      <img
+        src="https://i.pravatar.cc/200"
+        alt="Foto Profil"
+        class="w-32 h-32 rounded-full mx-auto shadow-lg mb-4"
+      />
+      <h2 class="text-3xl font-bold mb-4">Halo, saya Broo 👋</h2>
+      <p class="max-w-xl mx-auto">
+        Saya sedang belajar web development. Ini adalah portfolio sederhana
+        pertama saya dengan Tailwind CSS 🚀
+      </p>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="p-10 bg-white dark:bg-gray-800">
+      <h2 class="text-2xl font-bold text-center mb-6">Projects</h2>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div
+          class="p-6 bg-gray-100 dark:bg-gray-700 rounded-xl shadow hover:shadow-lg transition"
+        >
+          <h3 class="text-xl font-bold">Project 1</h3>
+          <p class="text-gray-600 dark:text-gray-300">
+            Deskripsi singkat project pertama.
+          </p>
+        </div>
+        <div
+          class="p-6 bg-gray-100 dark:bg-gray-700 rounded-xl shadow hover:shadow-lg transition"
+        >
+          <h3 class="text-xl font-bold">Project 2</h3>
+          <p class="text-gray-600 dark:text-gray-300">
+            Deskripsi singkat project kedua.
+          </p>
+        </div>
+        <div
+          class="p-6 bg-gray-100 dark:bg-gray-700 rounded-xl shadow hover:shadow-lg transition"
+        >
+          <h3 class="text-xl font-bold">Project 3</h3>
+          <p class="text-gray-600 dark:text-gray-300">
+            Deskripsi singkat project ketiga.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="p-10 text-center">
+      <h2 class="text-2xl font-bold mb-4">Contact</h2>
+      <p>
+        Email:
+        <a href="mailto:broo@example.com" class="text-blue-600 underline"
+          >broo@example.com</a
+        >
+      </p>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-blue-600 text-white p-4 text-center">
+      © 2025 Dibuat dengan ❤️ oleh Broo
+    </footer>
+  </body>
+</html>
